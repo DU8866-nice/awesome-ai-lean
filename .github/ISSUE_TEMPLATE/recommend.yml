@@ -1,0 +1,34 @@
+name: 推荐项目 / Recommend a project
+description: 推荐一个和 AI 写 Lean 证明相关的项目 / Suggest a project about AI and Lean proofs
+title: "[推荐] "
+labels: ["recommendation"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址 / Repository
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 / Category
+      options:
+        - 给 AI 编程助手用的 Lean 工具 / Lean tools for AI coding agents
+        - 开源证明模型和系统 / Open prover models and systems
+        - 让程序和 Lean 对话 / Talking to Lean from code
+        - Lean 内置的自动证明 / Automation inside Lean
+        - 搜 Mathlib / Searching Mathlib
+        - 评测基准 / Benchmarks
+        - 大型形式化项目 / Large formalization projects
+        - 学 Lean / Learning Lean
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 推荐理由 / Why
+      description: 它解决什么问题？是开源的还是云服务？ / What does it do? Open source or hosted?
+    validations:
+      required: true

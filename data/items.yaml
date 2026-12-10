@@ -1,0 +1,250 @@
+# 清单数据。README.md 和 README.en.md 都由 scripts/build_readme.py 从这里生成。
+# 每个分类里按星标数从高到低排列；没有 repo 的条目排在最后。
+# hosted: true 表示是云服务（需要账号或 API），own: true 表示是本清单作者的项目。
+
+paths:
+  - zh: "只想先试试 Lean"
+    en: "Just trying Lean"
+    items: [leanprover-community/lean4web, leanprover-community/NNG4, PatrickMassot/GlimpseOfLean]
+  - zh: "让 Claude Code、Codex 帮你写证明"
+    en: "Let Claude Code or Codex write proofs"
+    items: [leanprover/vscode-lean4, oOo0oOo/lean-lsp-mcp, leanprover/skills, cameronfreer/lean4-skills]
+  - zh: "本地跑开源证明模型"
+    en: "Run an open prover model locally"
+    items: [deepseek-ai/DeepSeek-Prover-V2, Goedel-LM/Goedel-Prover-V2, project-numina/kimina-lean-server]
+  - zh: "训练或评测自己的证明器"
+    en: "Train or evaluate your own prover"
+    items: [lean-dojo/LeanDojo-v2, leanprover-community/repl, trishullab/PutnamBench, yangky11/miniF2F-lean4]
+  - zh: "参与大型形式化项目"
+    en: "Join a large formalization project"
+    items: [google-deepmind/formal-conjectures, teorth/equational_theories, PatrickMassot/leanblueprint]
+
+categories:
+  - id: agents
+    zh: "给 AI 编程助手用的 Lean 工具"
+    en: "Lean tools for AI coding agents"
+    intro_zh: "让 Claude Code、Codex 这类助手能看到证明目标和报错，自己改到 Lean 通过为止。"
+    intro_en: "Give coding agents such as Claude Code and Codex access to goals and errors so they can iterate until Lean accepts the proof."
+    items:
+      - repo: oOo0oOo/lean-lsp-mcp
+        zh: "把 Lean 语言服务器接成 MCP：AI 可以读当前目标、看报错、查悬停信息，还能调用 LeanSearch 和 Loogle 搜定理。"
+        en: "An MCP server over the Lean language server; agents can read goals, diagnostics and hover info and search with LeanSearch and Loogle."
+      - repo: cameronfreer/lean4-skills
+        zh: "Lean 4 定理证明的技能和工作流包，教 AI 助手怎么拆目标、查 Mathlib、处理 sorry。"
+        en: "A skill and workflow pack for Lean 4 theorem proving with AI coding agents."
+      - repo: frenzymath/Archon
+        zh: "把研究级数学自动形式化到 Lean 4：用依赖图蓝图编排证明；团队还发布了给 Codex、Claude Code 跑长任务的 Archon Horizon。"
+        en: "Autonomous formalization of research-level mathematics with DAG blueprints and proof orchestration; see also Archon Horizon for long-running Codex or Claude Code sessions."
+      - repo: ulamai/ulamai
+        zh: "开源的 Lean 证明器和形式化工具：大模型提出步骤，Lean 校验通过才算数，并从 mathlib 检索相关引理；一条命令证明指定定理。"
+        en: "An open-source Lean prover and formalizer; an LLM proposes steps, Lean checks them, and premises are retrieved from mathlib."
+      - repo: scottnarmstrong/LeanAutoformalizationSkills
+        zh: "给 Codex、Claude Code 的形式化技能：项目设计、查 Mathlib、写证明、性能优化、独立审查和多人协作。"
+        en: "Skills for formalizing mathematics with Codex or Claude Code, from project design and Mathlib discovery to audits."
+      - repo: leanprover/skills
+        zh: "Lean 官方团队给 AI 写的技能包，覆盖写证明和写程序，并记录了每个技能比不用时好多少。"
+        en: "Official skills for AIs using Lean, covering proofs and programs, each evaluated against the base model."
+      - repo: AxiomMath/axle-mcp-server
+        hosted: true
+        zh: "Axiom Math 的远程 MCP 服务，接到 Claude 等助手后可以调用他们的 Lean 基础设施检查和改写证明。"
+        en: "Axiom Math's remote MCP server that connects agents such as Claude to its hosted Lean infrastructure."
+
+  - id: models
+    zh: "开源证明模型和系统"
+    en: "Open prover models and systems"
+    intro_zh: "输入 Lean 定理陈述，输出能通过 Lean 检查的证明。"
+    intro_en: "Given a Lean theorem statement, produce a proof that Lean accepts."
+    items:
+      - repo: deepseek-ai/DeepSeek-Prover-V2
+        zh: "DeepSeek 开源的 Lean 4 证明模型（671B 和 7B），先把难题拆成子目标再逐个证明。"
+        en: "DeepSeek's open Lean 4 prover (671B and 7B) that decomposes hard problems into subgoals."
+      - repo: deepseek-ai/DeepSeek-Prover-V1.5
+        zh: "上一代 7B 证明模型，用 Lean 反馈做强化学习，并结合树搜索。"
+        en: "The previous 7B prover, trained with reinforcement learning from Lean feedback and combined with tree search."
+      - repo: InternLM/InternLM-Math
+        zh: "上海人工智能实验室的中英双语数学模型，能写自然语言解答，也能写 Lean 证明。"
+        en: "Shanghai AI Lab's bilingual math models for both natural-language solutions and Lean proofs."
+      - repo: ByteDance-Seed/Seed-Prover
+        zh: "字节跳动 Seed 的证明系统：1.0 版在 IMO 2025 解出 6 题中的 4 题，1.5 版能证 PutnamBench 88% 的题；仓库公开了论文和这些题的 Lean 证明。"
+        en: "ByteDance Seed's prover; 1.0 solved 4 of 6 IMO 2025 problems and 1.5 proves 88% of PutnamBench. The repo has the papers and the Lean proofs."
+      - repo: lean-dojo/ReProver
+        zh: "LeanDojo 团队的检索增强证明器：先从库里找相关引理，再生成下一步策略。"
+        en: "LeanDojo's retrieval-augmented prover that retrieves premises before generating tactics."
+      - repo: Goedel-LM/Goedel-Prover
+        zh: "普林斯顿团队的第一代 7B 证明模型。"
+        en: "The first-generation 7B prover from the Princeton team."
+      - repo: Goedel-LM/Goedel-Prover-V2
+        zh: "第二代开源证明模型（8B 和 32B），会根据 Lean 的报错自我修正。"
+        en: "The second-generation open prover (8B and 32B) that revises its proofs from Lean's error messages."
+
+  - id: infra
+    zh: "让程序和 Lean 对话"
+    en: "Talking to Lean from code"
+    intro_zh: "把证明交给 Lean 检查、拿回目标和报错，是所有 AI 证明管线的底座。"
+    intro_en: "Send proofs to Lean and get goals and errors back; the base layer of every AI proving pipeline."
+    items:
+      - repo: lean-dojo/LeanCopilot
+        zh: "在 Lean 里直接调用大模型：推荐下一步策略、自动搜证明、选前提。"
+        en: "Use LLMs inside Lean to suggest tactics, search for proofs and select premises."
+      - repo: lean-dojo/LeanDojo
+        zh: "用 Python 和 Lean 交互、从 Lean 仓库抽取训练数据的工具（第一代）。"
+        en: "Interact with Lean from Python and extract training data from Lean repositories (first generation)."
+      - repo: leanprover-community/repl
+        zh: "Lean 4 的 JSON 交互 REPL，返回报错和 sorry 的位置，很多证明管线用它跟 Lean 通信。"
+        en: "A JSON REPL for Lean 4 that reports errors and sorries; many proving pipelines talk to Lean through it."
+      - repo: project-numina/kimina-lean-server
+        zh: "Project Numina 的 Lean 校验服务器和 Python 客户端，可以并行批量检查大量证明。"
+        en: "Project Numina's Lean verification server and Python client for checking many proofs in parallel."
+      - repo: AxiomMath/axiom-lean-engine
+        zh: "Axiom Math 给证明器用的 Lean 评测和元编程工具，也是 Axle 服务的引擎。"
+        en: "Axiom Math's Lean evaluation and metaprogramming utilities for provers, the engine behind Axle."
+      - repo: lean-dojo/LeanDojo-v2
+        zh: "端到端框架：追踪仓库、管理数据集、训练、评测和部署 AI 证明器。"
+        en: "An end-to-end framework for tracing repos, managing data and training, evaluating and deploying AI provers."
+      - repo: stanford-centaur/PyPantograph
+        zh: "斯坦福的 Lean 4 机器对机器交互接口，适合做搜索式证明器。"
+        en: "Stanford's machine-to-machine interaction system for Lean 4, suited to search-based provers."
+      - repo: augustepoiroux/LeanInteract
+        zh: "Lean 4 的 Python 接口，pip 即可安装，能指定 Lean 版本和项目。"
+        en: "A pip-installable Python interface for Lean 4 with configurable Lean versions and projects."
+
+  - id: automation
+    zh: "Lean 内置的自动证明"
+    en: "Automation inside Lean"
+    intro_zh: "不用大模型的经典自动化，常和 AI 搭配：AI 拆目标，它们收尾。"
+    intro_en: "Classic automation without LLMs, often paired with AI: the model splits goals and these close them."
+    items:
+      - repo: leanprover-community/aesop
+        zh: "白盒自动证明策略，按规则做最佳优先搜索，能看到它试了什么。"
+        en: "White-box proof search that applies rules best-first and shows what it tried."
+      - repo: leanprover-community/lean-auto
+        zh: "把 Lean 目标翻译给外部自动证明器和 SMT 求解器的接口。"
+        en: "An interface that sends Lean goals to external automated provers and SMT solvers."
+      - repo: leanprover-community/duper
+        zh: "Lean 里的叠加演算（superposition）自动证明器。"
+        en: "A superposition-based automated theorem prover for Lean."
+      - repo: chasenorman/Canonical
+        zh: "可靠且完备的类型居留求解器，能自动构造证明项。"
+        en: "A sound and complete type inhabitation solver that constructs proof terms automatically."
+      - repo: JOSHCLUNE/LeanHammer
+        zh: "Lean 的 hammer：把前提选择、外部证明器和证明重建串成一条命令。"
+        en: "A hammer for Lean combining premise selection, external provers and proof reconstruction."
+
+  - id: search
+    zh: "搜 Mathlib"
+    en: "Searching Mathlib"
+    items:
+      - repo: nomeata/loogle
+        zh: "按名字、类型和模式搜 Mathlib 定理，有网页版和命令行。"
+        en: "Search Mathlib by name, type and pattern, on the web or from the command line."
+      - repo: frenzymath/LeanSearch
+        zh: "用自然语言描述去搜 Mathlib 定理。"
+        en: "Search Mathlib theorems with natural-language queries."
+
+  - id: benchmarks
+    zh: "评测基准"
+    en: "Benchmarks"
+    items:
+      - repo: openai/miniF2F
+        zh: "奥赛风格的形式化基准，最常用的证明器成绩单（原仓库已归档）。"
+        en: "The olympiad-style formal benchmark most provers report on (original repo, archived)."
+      - repo: trishullab/PutnamBench
+        zh: "普特南数学竞赛题的形式化基准，有 Lean 4、Isabelle 和 Coq 版本。"
+        en: "Putnam competition problems formalized in Lean 4, Isabelle and Coq."
+      - repo: loganrjmurphy/LeanEuclid
+        zh: "欧几里得几何的自动形式化基准。"
+        en: "A benchmark for autoformalization in Euclidean geometry."
+      - repo: zhangir-azerbayev/ProofNet
+        zh: "本科数学教材习题的自动形式化和证明基准。"
+        en: "Undergraduate textbook exercises for autoformalization and proving."
+      - repo: yangky11/miniF2F-lean4
+        zh: "miniF2F 的 Lean 4 版本。"
+        en: "miniF2F ported to Lean 4."
+      - repo: Sphere-AI-Lab/FormalMATH-Bench
+        zh: "大规模的 Lean 4 形式化数学推理基准。"
+        en: "A large-scale benchmark of formal mathematical reasoning in Lean 4."
+
+  - id: projects
+    zh: "大型形式化项目"
+    en: "Large formalization projects"
+    intro_zh: "人和 AI 一起把真实的数学写成 Lean，也是 AI 证明最好的练习场。"
+    intro_en: "People and AI turning real mathematics into Lean; also the best proving ground for AI provers."
+    items:
+      - repo: leanprover-community/mathlib4
+        zh: "Lean 社区的数学库，几乎所有 AI 证明都建立在它上面。"
+        en: "The Lean community's mathematics library that almost every AI proof builds on."
+      - repo: teorth/analysis
+        zh: "陶哲轩为自己的教材《实分析 I》做的 Lean 配套版。"
+        en: "Terence Tao's Lean companion to his textbook Analysis I."
+      - repo: google-deepmind/formal-conjectures
+        zh: "Google DeepMind 收集的猜想形式化陈述，其中有大量 Erdős 问题，适合给 AI 当挑战题。"
+        en: "Google DeepMind's formalized conjecture statements, including many Erdős problems."
+      - repo: google-deepmind/formal-papers
+        zh: "Google DeepMind 把数学和计算机论文里的结果做成机器可检查的形式化，按年代分仓库收录。"
+        en: "Google DeepMind's open collection of machine-checked formalizations of math and CS papers, organized by decade."
+      - repo: ImperialCollegeLondon/FLT
+        zh: "伦敦帝国理工学院 Kevin Buzzard 领导的费马大定理证明形式化。"
+        en: "The formalization of the proof of Fermat's Last Theorem, led by Kevin Buzzard at Imperial College London."
+      - repo: teorth/equational_theories
+        zh: "陶哲轩发起的众包项目，用 Lean 和自动证明器梳理几千个方程理论之间的蕴含关系。"
+        en: "Terence Tao's crowdsourced project mapping implications between thousands of equational theories."
+      - repo: PatrickMassot/leanblueprint
+        zh: "给形式化项目生成“蓝图”网页的工具，定理依赖图和完成进度一目了然。"
+        en: "Build blueprint websites for formalization projects with dependency graphs and progress."
+      - repo: teorth/pfr
+        zh: "陶哲轩等人对多项式 Freiman–Ruzsa 猜想证明的形式化。"
+        en: "The formalization of the proof of the Polynomial Freiman–Ruzsa conjecture."
+      - repo: YuanheZ/lean-stat-learning-theory
+        zh: "完全验证、没有 sorry 的 Lean 4 统计学习理论库（ICML 2026）。"
+        en: "A fully verified, sorry-free Lean 4 library for statistical learning theory (ICML 2026)."
+
+  - id: learn
+    zh: "学 Lean"
+    en: "Learning Lean"
+    items:
+      - repo: leanprover/lean4
+        zh: "Lean 4 编程语言和定理证明器本体。"
+        en: "The Lean 4 programming language and theorem prover."
+      - repo: leanprover-community/mathematics_in_lean
+        zh: "《Mathematics in Lean》，边学数学边学 Lean 的官方社区教程。"
+        en: "Mathematics in Lean, the community tutorial for learning Lean through mathematics."
+      - repo: Julian/lean.nvim
+        zh: "Neovim 的 Lean 插件。"
+        en: "Lean support for Neovim."
+      - repo: Paper-Proof/paperproof
+        zh: "把 Lean 证明画成纸笔式的证明树，看懂 AI 写的证明很有用。"
+        en: "Shows Lean proofs as pen-and-paper style trees, handy for reading AI-written proofs."
+      - repo: PatrickMassot/GlimpseOfLean
+        zh: "给没耐心的人的 Lean 入门，几小时上手。"
+        en: "An introduction to theorem proving in Lean for the impatient."
+      - repo: leanprover-community/NNG4
+        zh: "自然数游戏：从皮亚诺公理开始一关关证明，最适合零基础入门，浏览器里就能玩。"
+        en: "The Natural Number Game, proving facts about numbers level by level from Peano's axioms, in the browser."
+      - repo: leanprover/vscode-lean4
+        zh: "VS Code 的 Lean 4 扩展，显示目标和报错的信息面板都在这里。"
+        en: "The VS Code extension for Lean 4 with the infoview for goals and errors."
+      - repo: leanprover/theorem_proving_in_lean4
+        zh: "官方教程《Theorem Proving in Lean 4》。"
+        en: "The official Theorem Proving in Lean 4 book."
+      - repo: leanprover-community/lean4web
+        zh: "浏览器里的 Lean 编辑器，不用安装就能写。"
+        en: "A Lean editor in the browser, no install needed."
+      - repo: DU8866-nice/leanstat
+        own: true
+        zh: "统计 Lean 4 项目的代码量，并给出 sorry、axiom 等证明相关的数字（本清单作者的项目）。"
+        en: "cloc for Lean 4, reporting proof-specific numbers such as sorries and axioms (by the author of this list)."
+
+related:
+  - repo: 34j/best-of-lean4
+    zh: "按星标排序的 Lean 4 项目大全。"
+    en: "A ranked list of Lean 4 projects."
+  - repo: marcusm117/Awesome-Autoformalization
+    zh: "自动形式化论文清单（ICML 2026）。"
+    en: "Autoformalization papers (ICML 2026)."
+  - repo: bonninr/awesome-ai-solved-math
+    zh: "用 AI 解决、反驳或推进的公开数学问题索引，附原始出处。"
+    en: "A source-linked index of open problems solved, refuted or settled with AI."
+  - url: https://www.erdosproblems.com/
+    name: "Erdős Problems"
+    zh: "Thomas Bloom 维护的 Erdős 问题数据库，很多 AI 证明新闻都来自这里。"
+    en: "Thomas Bloom's database of Erdős problems, the source of many AI-proof headlines."
