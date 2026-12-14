@@ -12,7 +12,7 @@ The hard part of an AI-written proof is knowing whether it is right. Lean checks
 
 The tools are spread across labs, universities and personal repos, often with similar names. This list groups them by what you want to do, says what each one is for, and flags new projects, hosted services and repos that haven't been updated in a while.
 
-54 projects · star counts refreshed 2026-12-10
+54 projects · star counts refreshed 2026-12-14
 
 ## Contents
 
@@ -50,12 +50,12 @@ The tools are spread across labs, universities and personal repos, often with si
 
 Give coding agents such as Claude Code and Codex access to goals and errors so they can iterate until Lean accepts the proof.
 
-- **[lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp)** — An MCP server over the Lean language server; agents can read goals, diagnostics and hover info and search with LeanSearch and Loogle. <sub>⭐ 580 · updated 2026-11</sub>
-- **[lean4-skills](https://github.com/cameronfreer/lean4-skills)** — A skill and workflow pack for Lean 4 theorem proving with AI coding agents. <sub>⭐ 517 · updated 2026-11</sub>
+- **[lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp)** — An MCP server over the Lean language server; agents can read goals, diagnostics and hover info and search with LeanSearch and Loogle. <sub>⭐ 584 · updated 2026-11</sub>
+- **[lean4-skills](https://github.com/cameronfreer/lean4-skills)** — A skill and workflow pack for Lean 4 theorem proving with AI coding agents. <sub>⭐ 521 · updated 2026-11</sub>
 - **[Archon](https://github.com/frenzymath/Archon)** — Autonomous formalization of research-level mathematics with DAG blueprints and proof orchestration; see also Archon Horizon for long-running Codex or Claude Code sessions. <sub>⭐ 236 · updated 2026-08</sub>
-- **[ulamai](https://github.com/ulamai/ulamai)** — An open-source Lean prover and formalizer; an LLM proposes steps, Lean checks them, and premises are retrieved from mathlib. <sub>⭐ 163 · updated 2026-08</sub>
-- **[LeanAutoformalizationSkills](https://github.com/scottnarmstrong/LeanAutoformalizationSkills)** — Skills for formalizing mathematics with Codex or Claude Code, from project design and Mathlib discovery to audits. <sub>⭐ 95 · updated 2026-12</sub>
-- **[leanprover/skills](https://github.com/leanprover/skills)** — Official skills for AIs using Lean, covering proofs and programs, each evaluated against the base model. <sub>⭐ 94 · updated 2026-02</sub>
+- **[ulamai](https://github.com/ulamai/ulamai)** — An open-source Lean prover and formalizer; an LLM proposes steps, Lean checks them, and premises are retrieved from mathlib. <sub>⭐ 164 · updated 2026-08</sub>
+- **[LeanAutoformalizationSkills](https://github.com/scottnarmstrong/LeanAutoformalizationSkills)** — Skills for formalizing mathematics with Codex or Claude Code, from project design and Mathlib discovery to audits. <sub>⭐ 101 · updated 2026-12</sub>
+- **[leanprover/skills](https://github.com/leanprover/skills)** — Official skills for AIs using Lean, covering proofs and programs, each evaluated against the base model. <sub>⭐ 96 · updated 2026-02</sub>
 - **[axle-mcp-server](https://github.com/AxiomMath/axle-mcp-server)** ☁️ — Axiom Math's remote MCP server that connects agents such as Claude to its hosted Lean infrastructure. <sub>⭐ 39 · updated 2026-09</sub>
 
 <a id="cat-models"></a>
@@ -65,11 +65,11 @@ Given a Lean theorem statement, produce a proof that Lean accepts.
 
 - **[DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2)** 💤 — DeepSeek's open Lean 4 prover (671B and 7B) that decomposes hard problems into subgoals. <sub>⭐ 1.3k · updated 2025-07</sub>
 - **[DeepSeek-Prover-V1.5](https://github.com/deepseek-ai/DeepSeek-Prover-V1.5)** 💤 — The previous 7B prover, trained with reinforcement learning from Lean feedback and combined with tree search. <sub>⭐ 599 · updated 2024-08</sub>
-- **[InternLM-Math](https://github.com/InternLM/InternLM-Math)** 💤 — Shanghai AI Lab's bilingual math models for both natural-language solutions and Lean proofs. <sub>⭐ 553 · updated 2024-10</sub>
+- **[InternLM-Math](https://github.com/InternLM/InternLM-Math)** 💤 — Shanghai AI Lab's bilingual math models for both natural-language solutions and Lean proofs. <sub>⭐ 554 · updated 2024-10</sub>
 - **[Seed-Prover](https://github.com/ByteDance-Seed/Seed-Prover)** — ByteDance Seed's prover; 1.0 solved 4 of 6 IMO 2025 problems and 1.5 proves 88% of PutnamBench. The repo has the papers and the Lean proofs. <sub>⭐ 444 · updated 2026-02</sub>
-- **[ReProver](https://github.com/lean-dojo/ReProver)** 💤 — LeanDojo's retrieval-augmented prover that retrieves premises before generating tactics. <sub>⭐ 341 · updated 2025-01</sub>
-- **[Goedel-Prover](https://github.com/Goedel-LM/Goedel-Prover)** 💤 — The first-generation 7B prover from the Princeton team. <sub>⭐ 244 · updated 2025-04</sub>
-- **[Goedel-Prover-V2](https://github.com/Goedel-LM/Goedel-Prover-V2)** 💤 — The second-generation open prover (8B and 32B) that revises its proofs from Lean's error messages. <sub>⭐ 203 · updated 2025-08</sub>
+- **[ReProver](https://github.com/lean-dojo/ReProver)** 💤 — LeanDojo's retrieval-augmented prover that retrieves premises before generating tactics. <sub>⭐ 342 · updated 2025-01</sub>
+- **[Goedel-Prover](https://github.com/Goedel-LM/Goedel-Prover)** 💤 — The first-generation 7B prover from the Princeton team. <sub>⭐ 245 · updated 2025-04</sub>
+- **[Goedel-Prover-V2](https://github.com/Goedel-LM/Goedel-Prover-V2)** 💤 — The second-generation open prover (8B and 32B) that revises its proofs from Lean's error messages. <sub>⭐ 204 · updated 2025-08</sub>
 
 <a id="cat-infra"></a>
 ## Talking to Lean from code
@@ -77,11 +77,11 @@ Given a Lean theorem statement, produce a proof that Lean accepts.
 Send proofs to Lean and get goals and errors back; the base layer of every AI proving pipeline.
 
 - **[LeanCopilot](https://github.com/lean-dojo/LeanCopilot)** — Use LLMs inside Lean to suggest tactics, search for proofs and select premises. <sub>⭐ 1.4k · updated 2026-11</sub>
-- **[LeanDojo](https://github.com/lean-dojo/LeanDojo)** — Interact with Lean from Python and extract training data from Lean repositories (first generation). <sub>⭐ 859 · updated 2026-01</sub>
-- **[leanprover-community/repl](https://github.com/leanprover-community/repl)** — A JSON REPL for Lean 4 that reports errors and sorries; many proving pipelines talk to Lean through it. <sub>⭐ 244 · updated 2026-12</sub>
-- **[kimina-lean-server](https://github.com/project-numina/kimina-lean-server)** — Project Numina's Lean verification server and Python client for checking many proofs in parallel. <sub>⭐ 221 · updated 2026-01</sub>
+- **[LeanDojo](https://github.com/lean-dojo/LeanDojo)** — Interact with Lean from Python and extract training data from Lean repositories (first generation). <sub>⭐ 861 · updated 2026-01</sub>
+- **[leanprover-community/repl](https://github.com/leanprover-community/repl)** — A JSON REPL for Lean 4 that reports errors and sorries; many proving pipelines talk to Lean through it. <sub>⭐ 245 · updated 2026-12</sub>
+- **[kimina-lean-server](https://github.com/project-numina/kimina-lean-server)** — Project Numina's Lean verification server and Python client for checking many proofs in parallel. <sub>⭐ 223 · updated 2026-01</sub>
 - **[axiom-lean-engine](https://github.com/AxiomMath/axiom-lean-engine)** — Axiom Math's Lean evaluation and metaprogramming utilities for provers, the engine behind Axle. <sub>⭐ 198 · updated 2026-12</sub>
-- **[LeanDojo-v2](https://github.com/lean-dojo/LeanDojo-v2)** — An end-to-end framework for tracing repos, managing data and training, evaluating and deploying AI provers. <sub>⭐ 170 · updated 2026-11</sub>
+- **[LeanDojo-v2](https://github.com/lean-dojo/LeanDojo-v2)** — An end-to-end framework for tracing repos, managing data and training, evaluating and deploying AI provers. <sub>⭐ 171 · updated 2026-11</sub>
 - **[PyPantograph](https://github.com/stanford-centaur/PyPantograph)** — Stanford's machine-to-machine interaction system for Lean 4, suited to search-based provers. <sub>⭐ 153 · updated 2026-10</sub>
 - **[LeanInteract](https://github.com/augustepoiroux/LeanInteract)** — A pip-installable Python interface for Lean 4 with configurable Lean versions and projects. <sub>⭐ 139 · updated 2026-10</sub>
 
@@ -90,7 +90,7 @@ Send proofs to Lean and get goals and errors back; the base layer of every AI pr
 
 Classic automation without LLMs, often paired with AI: the model splits goals and these close them.
 
-- **[aesop](https://github.com/leanprover-community/aesop)** — White-box proof search that applies rules best-first and shows what it tried. <sub>⭐ 426 · updated 2026-12</sub>
+- **[aesop](https://github.com/leanprover-community/aesop)** — White-box proof search that applies rules best-first and shows what it tried. <sub>⭐ 428 · updated 2026-12</sub>
 - **[lean-auto](https://github.com/leanprover-community/lean-auto)** — An interface that sends Lean goals to external automated provers and SMT solvers. <sub>⭐ 200 · updated 2026-11</sub>
 - **[duper](https://github.com/leanprover-community/duper)** — A superposition-based automated theorem prover for Lean. <sub>⭐ 123 · updated 2026-11</sub>
 - **[Canonical](https://github.com/chasenorman/Canonical)** — A sound and complete type inhabitation solver that constructs proof terms automatically. <sub>⭐ 113 · updated 2026-11</sub>
@@ -106,10 +106,10 @@ Classic automation without LLMs, often paired with AI: the model splits goals an
 ## Benchmarks
 
 - **[miniF2F](https://github.com/openai/miniF2F)** 📦 — The olympiad-style formal benchmark most provers report on (original repo, archived). <sub>⭐ 438 · updated 2023-08</sub>
-- **[PutnamBench](https://github.com/trishullab/PutnamBench)** — Putnam competition problems formalized in Lean 4, Isabelle and Coq. <sub>⭐ 274 · updated 2026-12</sub>
-- **[LeanEuclid](https://github.com/loganrjmurphy/LeanEuclid)** — A benchmark for autoformalization in Euclidean geometry. <sub>⭐ 149 · updated 2026-10</sub>
+- **[PutnamBench](https://github.com/trishullab/PutnamBench)** — Putnam competition problems formalized in Lean 4, Isabelle and Coq. <sub>⭐ 275 · updated 2026-12</sub>
+- **[LeanEuclid](https://github.com/loganrjmurphy/LeanEuclid)** — A benchmark for autoformalization in Euclidean geometry. <sub>⭐ 150 · updated 2026-10</sub>
 - **[ProofNet](https://github.com/zhangir-azerbayev/ProofNet)** 💤 — Undergraduate textbook exercises for autoformalization and proving. <sub>⭐ 132 · updated 2024-10</sub>
-- **[miniF2F-lean4](https://github.com/yangky11/miniF2F-lean4)** — miniF2F ported to Lean 4. <sub>⭐ 78 · updated 2026-03</sub>
+- **[miniF2F-lean4](https://github.com/yangky11/miniF2F-lean4)** — miniF2F ported to Lean 4. <sub>⭐ 76 · updated 2026-03</sub>
 - **[FormalMATH-Bench](https://github.com/Sphere-AI-Lab/FormalMATH-Bench)** — A large-scale benchmark of formal mathematical reasoning in Lean 4. <sub>⭐ 76 · updated 2026-08</sub>
 
 <a id="cat-projects"></a>
@@ -119,25 +119,25 @@ People and AI turning real mathematics into Lean; also the best proving ground f
 
 - **[mathlib4](https://github.com/leanprover-community/mathlib4)** — The Lean community's mathematics library that almost every AI proof builds on. <sub>⭐ 4.8k · updated 2026-12</sub>
 - **[teorth/analysis](https://github.com/teorth/analysis)** — Terence Tao's Lean companion to his textbook Analysis I. <sub>⭐ 2k · updated 2026-11</sub>
+- **[formal-papers](https://github.com/google-deepmind/formal-papers)** 🆕 — Google DeepMind's open collection of machine-checked formalizations of math and CS papers, organized by decade. <sub>⭐ 1.6k · updated 2026-12</sub>
 - **[formal-conjectures](https://github.com/google-deepmind/formal-conjectures)** — Google DeepMind's formalized conjecture statements, including many Erdős problems. <sub>⭐ 1.5k · updated 2026-12</sub>
-- **[formal-papers](https://github.com/google-deepmind/formal-papers)** 🆕 — Google DeepMind's open collection of machine-checked formalizations of math and CS papers, organized by decade. <sub>⭐ 1.5k · updated 2026-12</sub>
 - **[FLT](https://github.com/ImperialCollegeLondon/FLT)** — The formalization of the proof of Fermat's Last Theorem, led by Kevin Buzzard at Imperial College London. <sub>⭐ 1.1k · updated 2026-12</sub>
-- **[equational_theories](https://github.com/teorth/equational_theories)** — Terence Tao's crowdsourced project mapping implications between thousands of equational theories. <sub>⭐ 573 · updated 2026-12</sub>
-- **[leanblueprint](https://github.com/PatrickMassot/leanblueprint)** — Build blueprint websites for formalization projects with dependency graphs and progress. <sub>⭐ 415 · updated 2025-12</sub>
-- **[pfr](https://github.com/teorth/pfr)** — The formalization of the proof of the Polynomial Freiman–Ruzsa conjecture. <sub>⭐ 248 · updated 2026-12</sub>
+- **[equational_theories](https://github.com/teorth/equational_theories)** — Terence Tao's crowdsourced project mapping implications between thousands of equational theories. <sub>⭐ 575 · updated 2026-12</sub>
+- **[leanblueprint](https://github.com/PatrickMassot/leanblueprint)** — Build blueprint websites for formalization projects with dependency graphs and progress. <sub>⭐ 416 · updated 2025-12</sub>
+- **[pfr](https://github.com/teorth/pfr)** — The formalization of the proof of the Polynomial Freiman–Ruzsa conjecture. <sub>⭐ 247 · updated 2026-12</sub>
 - **[lean-stat-learning-theory](https://github.com/YuanheZ/lean-stat-learning-theory)** — A fully verified, sorry-free Lean 4 library for statistical learning theory (ICML 2026). <sub>⭐ 146 · updated 2026-07</sub>
 
 <a id="cat-learn"></a>
 ## Learning Lean
 
-- **[lean4](https://github.com/leanprover/lean4)** — The Lean 4 programming language and theorem prover. <sub>⭐ 10.8k · updated 2026-12</sub>
-- **[mathematics_in_lean](https://github.com/leanprover-community/mathematics_in_lean)** — Mathematics in Lean, the community tutorial for learning Lean through mathematics. <sub>⭐ 651 · updated 2026-10</sub>
-- **[lean.nvim](https://github.com/Julian/lean.nvim)** — Lean support for Neovim. <sub>⭐ 649 · updated 2026-12</sub>
-- **[paperproof](https://github.com/Paper-Proof/paperproof)** — Shows Lean proofs as pen-and-paper style trees, handy for reading AI-written proofs. <sub>⭐ 562 · updated 2026-11</sub>
-- **[GlimpseOfLean](https://github.com/PatrickMassot/GlimpseOfLean)** — An introduction to theorem proving in Lean for the impatient. <sub>⭐ 446 · updated 2026-04</sub>
-- **[NNG4](https://github.com/leanprover-community/NNG4)** — The Natural Number Game, proving facts about numbers level by level from Peano's axioms, in the browser. <sub>⭐ 426 · updated 2026-12</sub>
-- **[vscode-lean4](https://github.com/leanprover/vscode-lean4)** — The VS Code extension for Lean 4 with the infoview for goals and errors. <sub>⭐ 329 · updated 2026-12</sub>
-- **[theorem_proving_in_lean4](https://github.com/leanprover/theorem_proving_in_lean4)** — The official Theorem Proving in Lean 4 book. <sub>⭐ 310 · updated 2026-11</sub>
+- **[lean4](https://github.com/leanprover/lean4)** — The Lean 4 programming language and theorem prover. <sub>⭐ 11k · updated 2026-12</sub>
+- **[mathematics_in_lean](https://github.com/leanprover-community/mathematics_in_lean)** — Mathematics in Lean, the community tutorial for learning Lean through mathematics. <sub>⭐ 656 · updated 2026-10</sub>
+- **[lean.nvim](https://github.com/Julian/lean.nvim)** — Lean support for Neovim. <sub>⭐ 652 · updated 2026-12</sub>
+- **[paperproof](https://github.com/Paper-Proof/paperproof)** — Shows Lean proofs as pen-and-paper style trees, handy for reading AI-written proofs. <sub>⭐ 564 · updated 2026-11</sub>
+- **[GlimpseOfLean](https://github.com/PatrickMassot/GlimpseOfLean)** — An introduction to theorem proving in Lean for the impatient. <sub>⭐ 449 · updated 2026-04</sub>
+- **[NNG4](https://github.com/leanprover-community/NNG4)** — The Natural Number Game, proving facts about numbers level by level from Peano's axioms, in the browser. <sub>⭐ 428 · updated 2026-12</sub>
+- **[vscode-lean4](https://github.com/leanprover/vscode-lean4)** — The VS Code extension for Lean 4 with the infoview for goals and errors. <sub>⭐ 331 · updated 2026-12</sub>
+- **[theorem_proving_in_lean4](https://github.com/leanprover/theorem_proving_in_lean4)** — The official Theorem Proving in Lean 4 book. <sub>⭐ 312 · updated 2026-11</sub>
 - **[lean4web](https://github.com/leanprover-community/lean4web)** — A Lean editor in the browser, no install needed. <sub>⭐ 174 · updated 2026-12</sub>
 - **[leanstat](https://github.com/DU8866-nice/leanstat)** 🆕 — cloc for Lean 4, reporting proof-specific numbers such as sorries and axioms (by the author of this list). <sub>updated 2026-11</sub>
 
