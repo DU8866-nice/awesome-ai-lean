@@ -2,39 +2,39 @@
  "34j/best-of-lean4": {
   "archived": false,
   "created": "2023-11-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "CC-BY-SA-4.0",
-  "pushed": "2026-12-11",
-  "stars": 155
+  "pushed": "2026-12-17",
+  "stars": 154
  },
  "AxiomMath/axiom-lean-engine": {
   "archived": false,
   "created": "2026-02-22",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
-  "pushed": "2026-12-02",
-  "stars": 198
+  "pushed": "2026-12-16",
+  "stars": 204
  },
  "AxiomMath/axle-mcp-server": {
   "archived": false,
   "created": "2026-03-01",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-09-16",
-  "stars": 39
+  "stars": 40
  },
  "ByteDance-Seed/Seed-Prover": {
   "archived": false,
   "created": "2025-07-16",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-02-13",
-  "stars": 444
+  "stars": 445
  },
  "DU8866-nice/leanstat": {
   "archived": false,
   "created": "2026-11-25",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-11-25",
   "stars": 0
@@ -42,31 +42,31 @@
  "Goedel-LM/Goedel-Prover": {
   "archived": false,
   "created": "2025-01-31",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2025-04-04",
-  "stars": 245
+  "stars": 246
  },
  "Goedel-LM/Goedel-Prover-V2": {
   "archived": false,
   "created": "2025-07-14",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": null,
   "pushed": "2025-08-27",
-  "stars": 204
+  "stars": 206
  },
  "ImperialCollegeLondon/FLT": {
   "archived": false,
   "created": "2023-11-19",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-14",
-  "stars": 1071
+  "pushed": "2026-12-20",
+  "stars": 1074
  },
  "InternLM/InternLM-Math": {
   "archived": false,
   "created": "2024-01-22",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2024-10-22",
   "stars": 554
@@ -74,71 +74,71 @@
  "JOSHCLUNE/LeanHammer": {
   "archived": false,
   "created": "2025-04-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-11-26",
-  "stars": 107
+  "pushed": "2026-12-20",
+  "stars": 108
  },
  "Julian/lean.nvim": {
   "archived": false,
   "created": "2020-12-30",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
-  "pushed": "2026-12-14",
-  "stars": 652
+  "pushed": "2026-12-21",
+  "stars": 659
  },
  "Paper-Proof/paperproof": {
   "archived": false,
   "created": "2023-03-16",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-11-24",
-  "stars": 564
+  "stars": 565
  },
  "PatrickMassot/GlimpseOfLean": {
   "archived": false,
   "created": "2023-05-08",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-04-17",
-  "stars": 449
+  "stars": 454
  },
  "PatrickMassot/leanblueprint": {
   "archived": false,
   "created": "2021-01-22",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2025-12-23",
-  "stars": 416
+  "stars": 418
  },
  "Sphere-AI-Lab/FormalMATH-Bench": {
   "archived": false,
   "created": "2025-05-03",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-08-24",
-  "stars": 76
+  "stars": 77
  },
  "YuanheZ/lean-stat-learning-theory": {
   "archived": false,
   "created": "2026-02-01",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-07-15",
-  "stars": 146
+  "stars": 148
  },
  "augustepoiroux/LeanInteract": {
   "archived": false,
   "created": "2025-02-05",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-10-18",
-  "stars": 139
+  "stars": 140
  },
  "bonninr/awesome-ai-solved-math": {
   "archived": false,
   "created": "2026-07-23",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "CC0-1.0",
   "pushed": "2026-07-23",
   "stars": 3
@@ -146,39 +146,39 @@
  "cameronfreer/lean4-skills": {
   "archived": false,
   "created": "2025-10-17",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-11-08",
-  "stars": 521
+  "stars": 527
  },
  "chasenorman/Canonical": {
   "archived": false,
   "created": "2025-04-14",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
-  "pushed": "2026-11-12",
+  "pushed": "2026-12-18",
   "stars": 113
  },
  "deepseek-ai/DeepSeek-Prover-V1.5": {
   "archived": false,
   "created": "2024-08-15",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2024-08-16",
-  "stars": 599
+  "stars": 600
  },
  "deepseek-ai/DeepSeek-Prover-V2": {
   "archived": false,
   "created": "2025-04-30",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "NOASSERTION",
   "pushed": "2025-07-18",
-  "stars": 1338
+  "stars": 1341
  },
  "frenzymath/Archon": {
   "archived": false,
   "created": "2026-03-22",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-08-17",
   "stars": 236
@@ -186,7 +186,7 @@
  "frenzymath/LeanSearch": {
   "archived": false,
   "created": "2025-03-07",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-01-23",
   "stars": 62
@@ -194,47 +194,47 @@
  "google-deepmind/formal-conjectures": {
   "archived": false,
   "created": "2025-05-12",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-14",
-  "stars": 1534
+  "pushed": "2026-12-21",
+  "stars": 1563
  },
  "google-deepmind/formal-papers": {
   "archived": false,
   "created": "2026-12-04",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-11",
-  "stars": 1622
+  "pushed": "2026-12-21",
+  "stars": 1679
  },
  "lean-dojo/LeanCopilot": {
   "archived": false,
   "created": "2023-09-09",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
-  "pushed": "2026-11-16",
-  "stars": 1358
+  "pushed": "2026-12-20",
+  "stars": 1361
  },
  "lean-dojo/LeanDojo": {
   "archived": false,
   "created": "2023-06-13",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
-  "pushed": "2026-01-18",
-  "stars": 861
+  "pushed": "2026-12-20",
+  "stars": 864
  },
  "lean-dojo/LeanDojo-v2": {
   "archived": false,
   "created": "2025-10-16",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
-  "pushed": "2026-11-04",
-  "stars": 171
+  "pushed": "2026-12-17",
+  "stars": 176
  },
  "lean-dojo/ReProver": {
   "archived": false,
   "created": "2023-03-16",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2025-01-30",
   "stars": 342
@@ -242,135 +242,135 @@
  "leanprover-community/NNG4": {
   "archived": false,
   "created": "2023-04-25",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-12",
-  "stars": 428
+  "pushed": "2026-12-20",
+  "stars": 430
  },
  "leanprover-community/aesop": {
   "archived": false,
   "created": "2021-06-01",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-10",
-  "stars": 428
+  "pushed": "2026-12-21",
+  "stars": 429
  },
  "leanprover-community/duper": {
   "archived": false,
   "created": "2021-11-03",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-11-24",
+  "pushed": "2026-12-18",
   "stars": 123
  },
  "leanprover-community/lean-auto": {
   "archived": false,
   "created": "2023-07-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-11-24",
-  "stars": 200
+  "pushed": "2026-12-18",
+  "stars": 202
  },
  "leanprover-community/lean4web": {
   "archived": false,
   "created": "2022-10-25",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-12-06",
-  "stars": 174
+  "stars": 176
  },
  "leanprover-community/mathematics_in_lean": {
   "archived": false,
   "created": "2020-04-25",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-10-28",
-  "stars": 656
+  "pushed": "2026-12-18",
+  "stars": 662
  },
  "leanprover-community/mathlib4": {
   "archived": false,
   "created": "2021-05-09",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-14",
-  "stars": 4848
+  "pushed": "2026-12-21",
+  "stars": 4890
  },
  "leanprover-community/repl": {
   "archived": false,
   "created": "2023-03-30",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-19",
   "stars": 245
  },
  "leanprover/lean4": {
   "archived": false,
   "created": "2018-04-15",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-14",
-  "stars": 10963
+  "pushed": "2026-12-21",
+  "stars": 11124
  },
  "leanprover/skills": {
   "archived": false,
   "created": "2026-02-20",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-02-25",
-  "stars": 96
+  "stars": 102
  },
  "leanprover/theorem_proving_in_lean4": {
   "archived": false,
   "created": "2021-08-24",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-11-23",
-  "stars": 312
+  "stars": 315
  },
  "leanprover/vscode-lean4": {
   "archived": false,
   "created": "2020-12-31",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-11",
-  "stars": 331
+  "pushed": "2026-12-19",
+  "stars": 330
  },
  "loganrjmurphy/LeanEuclid": {
   "archived": false,
   "created": "2024-05-27",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-10-13",
-  "stars": 150
+  "stars": 151
  },
  "marcusm117/Awesome-Autoformalization": {
   "archived": false,
   "created": "2026-06-02",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-06-09",
-  "stars": 7
+  "stars": 8
  },
  "nomeata/loogle": {
   "archived": false,
   "created": "2023-08-19",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-07-09",
-  "stars": 163
+  "stars": 166
  },
  "oOo0oOo/lean-lsp-mcp": {
   "archived": false,
   "created": "2025-03-29",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-11-03",
-  "stars": 584
+  "stars": 589
  },
  "openai/miniF2F": {
   "archived": true,
   "created": "2021-05-04",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": null,
   "pushed": "2023-08-16",
   "stars": 438
@@ -378,55 +378,55 @@
  "project-numina/kimina-lean-server": {
   "archived": false,
   "created": "2025-04-23",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-01-11",
-  "stars": 223
+  "stars": 226
  },
  "scottnarmstrong/LeanAutoformalizationSkills": {
   "archived": false,
   "created": "2026-10-04",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "CC-BY-4.0",
   "pushed": "2026-12-03",
-  "stars": 101
+  "stars": 107
  },
  "stanford-centaur/PyPantograph": {
   "archived": false,
   "created": "2024-04-11",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-10-30",
-  "stars": 153
+  "stars": 155
  },
  "teorth/analysis": {
   "archived": false,
   "created": "2025-05-31",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
   "pushed": "2026-11-29",
-  "stars": 2030
+  "stars": 2035
  },
  "teorth/equational_theories": {
   "archived": false,
   "created": "2024-09-26",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-13",
-  "stars": 575
+  "pushed": "2026-12-18",
+  "stars": 577
  },
  "teorth/pfr": {
   "archived": false,
   "created": "2023-11-12",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "Apache-2.0",
-  "pushed": "2026-12-04",
+  "pushed": "2026-12-16",
   "stars": 247
  },
  "trishullab/PutnamBench": {
   "archived": false,
   "created": "2024-04-26",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": null,
   "pushed": "2026-12-08",
   "stars": 275
@@ -434,7 +434,7 @@
  "ulamai/ulamai": {
   "archived": false,
   "created": "2026-02-13",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": null,
   "pushed": "2026-08-09",
   "stars": 164
@@ -442,15 +442,15 @@
  "yangky11/miniF2F-lean4": {
   "archived": false,
   "created": "2023-08-28",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2026-03-25",
-  "stars": 76
+  "stars": 77
  },
  "zhangir-azerbayev/ProofNet": {
   "archived": false,
   "created": "2022-04-04",
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "license": "MIT",
   "pushed": "2024-10-14",
   "stars": 132
